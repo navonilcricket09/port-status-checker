@@ -1,0 +1,12 @@
+TCP PORT STATUS CHECKER | 2026-12-09T15:01:03.368716+00:00
+Target: 127.0.0.1 | Timeout: 3.0s
+PORT      STATUS
+-----------------------------------
+8764      CLOSED
+8765      OPEN
+8766      CLOSED
+Timeouts suggest possible filtering; they do not prove it.
+OPEN: 1
+CLOSED: 2
+POSSIBLY FILTERED: 0
+ERROR: 0
